@@ -30,6 +30,10 @@
                 box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
                 background-color: #fff;
                 border: 1px solid black;
+                margin-right: auto;
+                margin-left: auto;
+                margin-top: auto;
+                margin-bottom: auto;
             }
 
             /* Make the image fill the 500x500 area without distortion */
@@ -45,9 +49,16 @@
     <h3> The day is : {{ day }} and date is : {{ date }} <h3>
 
     <div class="image-container">
-         <img src="{{ url_for('static', filename=day.lower() + '.jpg') }}">
+
+        <img src="{{ url_for('static', filename=day.lower() + '.jpg') }}">
+        
+    </div>
+    <div class="quote-container">
+        <p>"{{ quote }} "</p>
+        <p>- {{ author }}</p>
 
     </div>
          
+   
 </body>
 </html>
